@@ -1,0 +1,415 @@
+/*
+Code by @ashencovenant
+Icon font by Game Icons
+Icon font by Fontawesome
+Uploaded: 14/11/2026
+Private code. Do not use without permission. To request it, you can contact me on my Tumblr.
+
+
+Site: https://ashencovenant.tumblr.com/
+Support me: https://ko-fi.com/ashencovenant
+*/
+
+.grurolash_ {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.grurolash_ .filetemp-01 {
+    width: 800px;
+    height: 700px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    background: var(--accolor-bg);
+}
+
+.grurolash_ .filetemp-01-lef {
+    width: 100px;
+    height: 95%;
+    background: var(--accolor-1);
+    border-radius: 50px;
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grurolash_ .filetemp-01-mimg {
+    width: 70px;
+    height: 70px;
+    background: var(--accolor-2);
+    border-radius: 50%;
+    margin-top: auto;
+    margin-bottom: 20px;
+    filter: grayscale(var(--acgray));
+    background-size: cover !important;
+}
+
+.grurolash_ .filetemp-01-rig {
+    width: 350px;
+    height: 95%;
+    background: var(--accolor-2);
+    border-radius: 50px 0px 50px;
+    margin-left: auto;
+    margin-right: 15px;
+    background-size: cover !important;
+position: relative;
+    z-index: 1;
+}
+
+.grurolash_ .filetemp-01-nombg {
+    width: 400px;
+    height: 200px;
+    background: var(--accolor-bg);
+    border-radius: 0px 50px 0px 0px; 
+    position: absolute;
+    left: 150px;
+    bottom: 15px; 
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.grurolash_ .filetemp-01-nombg::before {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: -50px;
+    right: 65px; 
+    background: radial-gradient(circle at 100% 0%, transparent 50px, var(--accolor-bg) 50.5px);
+}
+
+.grurolash_ .filetemp-01-nombg::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    bottom: 0px;
+    right: -50px;
+    background: radial-gradient(circle at 100% 0%, transparent 50px, var(--accolor-bg) 50.5px);
+}
+
+.grurolash_ .filetemp-01-nom {
+    font: 60px MADE INFINITY Outline Personal Use;
+    text-transform: uppercase;
+    font-weight: 900;
+    margin-right: auto;
+    color: var(--accolor-1);
+}
+
+.grurolash_ .filetemp-01-nom2 {
+    font: 11px Montserrat;
+    font-weight: 800;
+    margin-top: -15px;
+    background: var(--accolor-1);
+    color: var(--accolor-bg);
+    text-align: center;
+    letter-spacing: 10px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.grurolash_ .filetemp-01-nom i {
+    position: absolute;
+    right: 30px;
+    top: 10px;
+    font-size: 80px;
+    color: var(--accolor-1);
+}
+
+.grurolash_ .filetemp-radio {
+    display: none;
+}
+
+.grurolash_ .filetemp-01-botons {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.grurolash_ .filetemp-01-btn {
+    border: none;
+    color: var(--accolor-2);
+    font-size: 20px;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.grurolash_ .filetemp-01-btn:hover {
+    color: var(--accolor-bg);
+    transform: scale(1.1);
+}
+
+.grurolash_ .filetemp-01-seccon{
+    background: var(--accolor-bg);
+    width: 250px;
+    height: 470px;
+    position: absolute;
+    left: 150px;
+    top: 15px;
+    z-index: 3;
+    overflow: hidden;
+    counter-reset: item-counter;
+}
+
+.grurolash_ .filetemp-01-conts {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.4s ease;
+    overflow-y: auto;
+}
+
+.grurolash_ .filetemp-01-conts.ftcont-1 {
+    transform: translateX(-100%);
+}
+
+.grurolash_ .filetemp-01-conts.ftcont-2 {
+    transform: translateY(-100%);
+}
+
+.grurolash_ .filetemp-01-conts.ftcont-3 {
+    transform: translateX(-100%);
+}
+
+.grurolash_ .filetemp-01-conts.ftcont-4 {
+    transform: translateY(100%);
+}
+
+.grurolash_ .filetemp-01-conts.ftcont-5 {
+    transform: translateX(100%);
+}
+
+.grurolash_ #fttab-1:checked ~ .filetemp-01-seccon .ftcont-1,
+.grurolash_ #fttab-2:checked ~ .filetemp-01-seccon .ftcont-2,
+.grurolash_ #fttab-3:checked ~ .filetemp-01-seccon .ftcont-3,
+.grurolash_ #fttab-4:checked ~ .filetemp-01-seccon .ftcont-4,
+.grurolash_ #fttab-5:checked ~ .filetemp-01-seccon .ftcont-5 {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(0, 0);
+    z-index: 2;
+}
+
+.grurolash_ #fttab-1:checked ~ .filetemp-01-lef label[for="fttab-1"],
+.grurolash_ #fttab-2:checked ~ .filetemp-01-lef label[for="fttab-2"],
+.grurolash_ #fttab-3:checked ~ .filetemp-01-lef label[for="fttab-3"],
+.grurolash_ #fttab-4:checked ~ .filetemp-01-lef label[for="fttab-4"],
+.grurolash_ #fttab-5:checked ~ .filetemp-01-lef label[for="fttab-5"] {
+    color: var(--accolor-2);
+    transform: scale(1.1);
+}
+
+.grurolash_ #fttab-1:checked ~ .filetemp-01-lef label[for="fttab-1"] i,
+.grurolash_ #fttab-2:checked ~ .filetemp-01-lef label[for="fttab-2"] i,
+.grurolash_ #fttab-3:checked ~ .filetemp-01-lef label[for="fttab-3"] i,
+.grurolash_ #fttab-4:checked ~ .filetemp-01-lef label[for="fttab-4"] i,
+.grurolash_ #fttab-5:checked ~ .filetemp-01-lef label[for="fttab-5"] i {
+    color: var(--accolor-bg);
+}
+
+.grurolash_ .filetemp-01-datos {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.grurolash_ .filetemp-01-datos db {
+    width: 100%;
+    font: 10px Calibri;
+    box-sizing: border-box;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--accolor-bgd);
+}
+
+.grurolash_ .filetemp-01-datos db:first-of-type {
+    background: var(--accolor-1);
+    color: var(--accolor-bg);
+    padding: 5px 10px;
+    justify-content: center;
+    border-radius: 20px 0px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    font-size: 9px;
+    margin-bottom: 30px;
+}
+
+.grurolash_ .filetemp-01-datos db:last-of-type {
+    background: var(--accolor-1);
+    color: var(--accolor-bg);
+    padding: 20px;
+    margin-top: 30px;
+    text-transform: none;
+}
+
+.grurolash_ .filetemp-01-datos i {
+    background: var(--accolor-1);
+    color: var(--accolor-bg);
+    padding: 10px;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.grurolash_ .ftcont-2, .grurolash_ .ftcont-3, .grurolash_ .ftcont-4, .grurolash_ .ftcont-5 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.grurolash_ .filetemp-01-fra {
+    background: var(--accolor-1);
+    color: var(--accolor-bg);
+    padding: 20px;
+    box-sizing: border-box;
+    font: 10px Calibri;
+    counter-increment: item-counter;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.grurolash_ .filetemp-01-fra::before {
+    content: counter(item-counter, decimal-leading-zero);
+    font: 80px Montserrat;
+    position: absolute;
+    left: 0px;
+    color: var(--accolor-bg);
+}
+
+.grurolash_ .filetemp-01-txt {
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    text-align: justify;
+    font: 14px "Source Sans 3";
+    padding-right: 5px;
+    box-sizing: border-box;
+}
+
+.grurolash_ .filetemp-01-txt trr {
+    background: var(--accolor-1);
+    color: var(--accolor-bg);
+    display: inline-flex;
+    align-items: center;
+    padding: 0px 5px;
+    gap: 5px;
+    font-weight: 600;
+    box-sizing: border-box;
+    margin: 0px 3px;
+}
+
+.grurolash_ .filetemp-01-txt::-webkit-scrollbar {
+    width: 2px !important;
+}
+
+.grurolash_ .filetemp-01-txt::-webkit-scrollbar-track {
+    background: transparent !important;
+    border-radius: 10px !important;
+}
+
+.grurolash_ .filetemp-01-txt::-webkit-scrollbar-thumb {
+    background: var(--accolor-1) !important; 
+    border-radius: 10px !important;
+}
+
+.grurolash_ .filetemp-01-txt::-webkit-scrollbar-thumb:hover {
+    background: transparent !important; 
+}
+
+.grurolash_ .filetemp-01-mmpbg {
+    width: 60px;
+    height: 60px;
+    background: var(--accolor-bg);
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    z-index: 2;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grurolash_ .filetemp-01-mmpbg::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle at 0% 100%, transparent 20px, var(--accolor-bg) 20.5px);
+    position: absolute;
+    top: 18px;
+    left: -19px;
+}
+
+.grurolash_ .filetemp-01-mmpbg::after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle at 0% 100%, transparent 20px, var(--accolor-bg) 20.5px);
+    position: absolute;
+    bottom: -18px;
+    right: 15px;
+}
+
+.grurolash_ .filetemp-01-mmpc {
+    width: 50%;
+    height: 50%;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 7px;
+    left: 7px;
+}
+
+.accredi { 
+    margin: 10px auto; 
+    text-align: center; 
+} 
+
+.accredi a { 
+    font: 9px Calibri; 
+    text-transform: uppercase; 
+    text-decoration: none; 
+    color: #c3c3c3; 
+    display: inline-flex; 
+    align-items: baseline;
+} 
+
+.accredi a .accredhidden { 
+    display: inline-block; 
+    max-width: 0; 
+    overflow: hidden; 
+    white-space: nowrap; 
+    opacity: 0; 
+    transition: max-width 0.4s ease, opacity 0.3s ease; 
+} 
+
+.accredi a:hover .accredhidden { 
+    max-width: 120px; 
+    opacity: 1; 
+} 
+
+.edivar { 
+    display: none !important; 
+} 
+
+.grurolash_ *::selection { 
+    background: var(--accolorfs); 
+    color: var(--accolor-bg); 
+}
