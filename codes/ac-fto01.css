@@ -14,19 +14,6 @@ Support me: https://ko-fi.com/ashencovenant
     display: flex;
     justify-content: center;
     color: var(--accolorfont);
-
-    --acimg-1: url(https://i.ibb.co/0pKY7YbT/ffe645646.png);
-    --acbgsize: 110%;
-    --acbgcontrast: 130%;
-    --acbgbrillo: 20%;
-    --accolorfont: #c3c3c3;
-    --accolorfontr: #c3c3c3;
-    --accolorfontse: #c3c3c3;
-    --accolor-1: #413259;
-    --accolor-2: #24153d;
-    --accolor-3: #5b477a;
-    --accolorgra-1: #1a1a1a;
-    --accolorgra-2: #000;
 }
 
 .grurolash_, .grurolash_ * {box-sizing: border-box;}
