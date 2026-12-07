@@ -206,8 +206,8 @@ Support me: https://ko-fi.com/ashencovenant
     display: block;
     overflow: hidden;
     width: 100%;
-    height: 174px;
-    margin: 10px 0px 20px;
+    height: 190px;
+    margin: 10px 0px var(--accorbtn);
     flex-shrink: 0;
 }
 
