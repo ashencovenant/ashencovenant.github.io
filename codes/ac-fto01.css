@@ -1,0 +1,351 @@
+/*
+Code by @ashencovenant
+Icon font by Fontawesome
+Uploaded: 06/12/2026
+Private code. Do not use without permission. To request it, you can contact me on my Tumblr.
+
+
+Site: https://ashencovenant.tumblr.com/
+Support me: https://ko-fi.com/ashencovenant
+*/
+
+.grurolash_ {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    color: var(--accolorfont);
+
+    --acimg-1: url(https://i.ibb.co/0pKY7YbT/ffe645646.png);
+    --acbgsize: 110%;
+    --acbgcontrast: 130%;
+    --acbgbrillo: 20%;
+    --accolorfont: #c3c3c3;
+    --accolorfontr: #c3c3c3;
+    --accolorfontse: #c3c3c3;
+    --accolor-1: #413259;
+    --accolor-2: #24153d;
+    --accolor-3: #5b477a;
+    --accolorgra-1: #1a1a1a;
+    --accolorgra-2: #000;
+}
+
+.grurolash_, .grurolash_ * {box-sizing: border-box;}
+
+.grurolash_ *::selection { 
+    background: var(--accolor-1); 
+    color: contrast-color(var(--accolor-1));
+}
+
+.acfip01-body {
+    width: 800px;
+    height: 700px;
+    background: var(--acimg-1), #000;
+    background-size: var(--acbgsize);
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.acfip01-body::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    backdrop-filter: grayscale(1) contrast(var(--acbgcontrast)) brightness(var(--acbgbrillo));
+    z-index: 1;
+}
+.acfip01-body::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background: linear-gradient(0deg, var(--accolor-1) 0%, #1111117e 100%);
+    z-index: 2;
+}
+
+.acfip01-recp {
+    width: 80%;
+    height: 70%;
+    background: linear-gradient(180deg, var(--accolorgra-1) 0%, var(--accolorgra-2) 70%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    z-index: 3;
+    border-bottom: 20px solid var(--accolor-2);
+}
+
+.acfip01-mimg {
+    width: 200px;
+    height: 300px;
+    background: var(--acimg-1);
+    background-size: cover;
+    background-position: 0px 40px;
+    background-repeat: no-repeat;
+    filter: grayscale(1) contrast(var(--acbgcontrast));
+    position: absolute;
+    bottom: 0px;
+    right: -40px;
+}
+
+.acfip01-secsup {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+}
+
+.acfip01-secinf {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+    min-height: 0;
+    width: 480px;
+    max-width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.acfip01-title {
+    font: 50px Hello Bonia Serif;
+    line-height: 40px;
+    margin: 40px
+}
+
+.acfip01-title b {
+    font-weight: 400;
+    color: var(--accolor-1);
+}
+
+.acfip01-datcont {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    align-content: start;
+    grid-auto-rows: min-content;
+    gap: 10px;
+    font: 13px Bodoni Moda SC;
+    margin: 40px 0px 40px 0px;
+}
+
+.datoind {
+    display: flex;
+    gap: 10px;
+    align-items: center;    
+}
+
+.datoind i {
+    font-style: normal;
+    background: var(--accolor-1);
+    padding: 5px 10px;
+}
+
+.acfip01-regi {
+    font: 7px Calibri;
+    text-transform: uppercase;
+    position: absolute;
+    bottom: -14px;
+    right: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    color: var(--accolorfontr);
+}
+
+.acfip01-deco1 {
+    width: 200px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 30px;
+    margin-left: 40px;
+}
+
+.acfip01-deco1::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background: var(--accolor-1);
+}
+
+.acfip01-radio {
+  display: none;
+}
+
+.acfip01-bntsc {
+  display: flex;
+  gap: 10px;
+  order: 2;
+  flex-shrink: 0;
+}
+
+.acfip01-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.3s ease;
+}
+
+.acfip01-tab i {
+  transition: transform 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.acfip01-tab:hover i {
+  transform: scale(1.15);
+}
+
+#tab-pers:checked ~ .acfip01-bntsc label[for="tab-pers"],
+#tab-hist:checked ~ .acfip01-bntsc label[for="tab-hist"],
+#tab-hab:checked ~ .acfip01-bntsc label[for="tab-hab"],
+#tab-ext:checked ~ .acfip01-bntsc label[for="tab-ext"] {
+  background: var(--accolor-1);
+}
+
+#tab-pers:checked ~ .acfip01-bntsc label[for="tab-pers"] i,
+#tab-hist:checked ~ .acfip01-bntsc label[for="tab-hist"] i,
+#tab-hab:checked ~ .acfip01-bntsc label[for="tab-hab"] i,
+#tab-ext:checked ~ .acfip01-bntsc label[for="tab-ext"] i {
+  transform: scale(1.15);
+}
+
+.acfip01-panels {
+    display: block;
+    overflow: hidden;
+    width: 100%;
+    height: 174px;
+    margin: 10px 0px 20px;
+    flex-shrink: 0;
+}
+
+.acfip01-track {
+  display: flex;
+  width: 400%;
+  height: 100%; 
+  transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.acfip01-panel {
+    width: 25%;
+    height: 100%;
+    min-width: 0;
+    flex-shrink: 0;
+    opacity: 0.25;
+    transition: opacity 0.45s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+#tab-pers:checked ~ .acfip01-panels .acfip01-track {
+  transform: translateX(0%);
+}
+#tab-hist:checked ~ .acfip01-panels .acfip01-track {
+  transform: translateX(-25%);
+}
+#tab-hab:checked ~ .acfip01-panels .acfip01-track {
+  transform: translateX(-50%);
+}
+#tab-ext:checked ~ .acfip01-panels .acfip01-track {
+  transform: translateX(-75%);
+}
+
+#tab-pers:checked ~ .acfip01-panels .acfip01-panel:nth-child(1),
+#tab-hist:checked ~ .acfip01-panels .acfip01-panel:nth-child(2),
+#tab-hab:checked ~ .acfip01-panels .acfip01-panel:nth-child(3),
+#tab-ext:checked ~ .acfip01-panels .acfip01-panel:nth-child(4) {
+  opacity: 1;
+}
+
+.acfip01-panel h10 {
+    font: 900 9px Calibri;
+    text-transform: uppercase;
+    color: var(--accolor-3);
+    letter-spacing: 4px;
+    writing-mode: sideways-lr;
+    white-space: nowrap;
+    display: inline-block;
+    margin-left: 10px;
+    position: absolute;
+}
+
+.acfip01-panel .acfip01-text {
+    width: 91%;
+    height: 100%;
+    max-height: 100%;
+    margin-left: auto;
+    margin-right: 10px;
+    padding-right: 10px;
+    overflow-y: auto;
+    text-align: justify;
+    font: 14px Calibri;
+}
+
+.acfip01-panel .acfip01-text::-webkit-scrollbar {
+    width: 2px;
+    background: transparent;
+}
+
+.acfip01-panel .acfip01-text::-webkit-scrollbar-track,
+.acfip01-panel .acfip01-text::-webkit-scrollbar-track-piece,
+.acfip01-panel .acfip01-text::-webkit-scrollbar-corner {
+    background: transparent !important;
+}
+
+.acfip01-panel .acfip01-text::-webkit-scrollbar-thumb {
+    background: var(--accolorfont) !important;
+    border-radius: 999px;
+}
+
+.acfip01-panel .acfip01-text::-webkit-scrollbar-thumb:hover {
+    background: var(--accolorfont) !important;
+}
+
+.acfip01-panel .acfip01-text b {
+    background: var(--accolor-1);
+    color: contrast-color(var(--accolor-1));
+    padding: 1px 5px;
+    display: inline-flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.acfip01-panel .acfip01-text b i {
+    font-size: 10px;
+}
+
+
+/*Créditos*/
+.accredi { 
+    margin: 10px auto; 
+    text-align: center;
+  
+} 
+
+.accredi a { 
+    font: 9px Calibri; 
+    text-transform: uppercase; 
+    text-decoration: none; 
+    color: #c3c3c3; 
+    display: inline-flex; 
+    align-items: baseline;
+} 
+
+.accredi a .accredhidden { 
+    display: inline-block; 
+    max-width: 0; 
+    overflow: hidden; 
+    white-space: nowrap; 
+    opacity: 0; 
+    transition: max-width 0.4s ease, opacity 0.3s ease; 
+} 
+
+.accredi a:hover .accredhidden { 
+    max-width: 120px; 
+    opacity: 1; 
+} 
